@@ -5,6 +5,9 @@ Forensic document metadata extraction and analysis tool for DFIR practitioners.
 Detect AI-generated documents through forensic analysis of OOXML and PDF
 metadata. Zero third-party dependencies.
 
+Note: Expected SHA-256 for docexaminer.py:
+856f5cc0b92ecd7506f32dbaf1d4715d7bd9489063d6107c07666a2639a16cbb
+
 ---
 
 ## Modes
